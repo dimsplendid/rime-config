@@ -1,5 +1,5 @@
 # encoding: utf-8
-# 自由大新倉頡碼
+# 自由大新倉頡碼 + 我流
 #
 
 ---
@@ -3225,7 +3225,9 @@ encoder:
 鏽	clx
 頒	cm
 釭	cm
+鉐	cm
 釭	cm;
+鉐	cm;;
 銆	cma
 鐕	cma
 鐕	cma;
@@ -4024,6 +4026,7 @@ encoder:
 枺	ddj
 樊	ddk
 蠜	ddki
+礬	ddkm
 攀	ddkq
 礬	ddkr
 郴	ddl
@@ -4454,6 +4457,7 @@ encoder:
 樉	dkk
 樉	dkk;
 刔	dkln
+礬	dkm
 整	dkmm
 礬	dkmr
 桋	dkn
@@ -4527,8 +4531,10 @@ encoder:
 本	dm
 杠	dm
 末	dm
+柘	dm
 杠	dm;
 末	dm;;
+柘	dm;;;
 栢	dma
 榗	dma
 橬	dma
@@ -5649,6 +5655,7 @@ encoder:
 溞	eei
 溞	eei;
 剟	eeln
+碆	eem
 碆	eemr
 欼	eeno
 敪	eeok
@@ -5823,13 +5830,15 @@ encoder:
 泖	ehl;
 濞	ehl;;
 泜	ehm
+硰	ehm
 澨	ehm
 泩	ehm
 涶	ehm
 湰	ehm
 湼	ehm
-澨	ehm;
-泩	ehm;;
+硰	ehm;
+澨	ehm;;
+泩	ehm;;;
 璗	ehmg
 硰	ehmr
 瀏	ehn
@@ -6169,6 +6178,8 @@ encoder:
 潚	elx
 渄	ely
 江	em
+沰	em
+沰	em;
 潛	ema
 瀦	ema
 溍	ema
@@ -7614,7 +7625,9 @@ encoder:
 熽	flx
 光	fm
 灴	fm
+炻	fm
 灴	fm;
+炻	fm;;
 熸	fma
 炳	fmb
 燸	fmb
@@ -7757,6 +7770,7 @@ encoder:
 常	frb
 焆	frb
 焆	frb;
+賞	frbc
 賞	frc
 熉	frc
 熉	frc;
@@ -7770,17 +7784,23 @@ encoder:
 堂	frg
 牚	frh
 燀	frj
+常	frlb
 甞	frm
+瓽	frmn
+牚	frmh
 瓽	frn
+嘗	frpa
 掌	frq
 煰	frr
 焒	frr
 焒	frr;
+甞	frtm
 党	fru
 炾	fru
 炾	fru;
 裳	frv
 當	frw
+黨	frwf
 勞	fs
 労	fs
 労	fs;;
@@ -8131,6 +8151,7 @@ encoder:
 鼕	gehy
 螜	geli
 鼘	gell
+磬	gem
 磬	gemr
 鼟	gent
 罄	geou
@@ -8469,6 +8490,8 @@ encoder:
 壗	glt
 塿	glv
 均	gm
+坧	gm
+坧	gm;
 壩	gmb
 壖	gmb
 塥	gmb
@@ -9089,7 +9112,9 @@ encoder:
 制	hbln
 血	hbm
 笡	hbm
+礐	hbm
 笡	hbm;
+礐	hbm;;
 籲	hbmc
 顅	hbmc
 顅	hbmc;
@@ -9157,6 +9182,7 @@ encoder:
 劗	hcln
 劕	hcln
 劗	hcln;
+礜	hcm
 礜	hcmr
 乥	hcn
 酇	hcnl
@@ -9465,7 +9491,7 @@ encoder:
 簿	hei
 幋	helb
 螌	heli
-篞	hem
+磐	hem
 磐	hemr
 鄋	henl
 慇	hep
@@ -10777,6 +10803,8 @@ encoder:
 穨	hvlc
 鼬	hvlw
 箹	hvm
+鼫	hvm
+鼫	hvm;
 頹	hvmc
 瓾	hvmn
 鼯	hvmr
@@ -11125,6 +11153,7 @@ encoder:
 黂	idjc
 爢	idlf
 靡	idly
+磨	idm
 磨	idmr
 庲	ido
 怷	idp
@@ -11215,6 +11244,7 @@ encoder:
 禙	iflb
 神	ifll
 祧	iflo
+祏	ifm
 禰	ifmb
 禲	ifmb
 祢	ifmb
@@ -12042,6 +12072,7 @@ encoder:
 轚	jejj
 攰	jeks
 蟿	jeli
+礊	jem
 頍	jemc
 礊	jemr
 麪	jems
@@ -12457,6 +12488,7 @@ encoder:
 束	jlf
 塹	jlg
 吏	jlk
+磛	jlm
 磛	jlmr
 事	jln
 宨	jlo
@@ -14363,8 +14395,10 @@ encoder:
 裶	lly
 牓	llys
 北	lm
+袥	lm
 丄	lm
-丄	lm;
+袥	lm;
+丄	lm;;
 袹	lma
 襦	lmb
 裲	lmb
@@ -14703,6 +14737,8 @@ encoder:
 厭	mak
 厴	mal
 亘	mam
+碧	mam
+碧	mam;
 皕	mama
 碧	mamr
 鄑	manl
@@ -14798,8 +14834,10 @@ encoder:
 亙	mbm
 砠	mbm
 亘	mbm
+雼	mbm
 砠	mbm;
 亘	mbm;;
+雼	mbm;;;
 需	mbmb
 顬	mbmc
 霊	mbmc
@@ -14942,6 +14980,7 @@ encoder:
 碴	mdm;
 砵	mdm;;
 砵	mdmf
+磿	mdm
 磿	mdmr
 邘	mdnl
 礎	mdo
@@ -15738,9 +15777,9 @@ encoder:
 厞	mly;
 二	mm
 矼	mm
-酥	mm;
+砳	mm
 矼	mm;
-矼	mm;;
+砳	mm;;
 覃	mmaj
 醒	mmam
 醍	mmao
@@ -15840,13 +15879,14 @@ encoder:
 醓	mmlt
 酖	mmlu
 三	mmm
+磊	mmm
 硜	mmm
 碔	mmm
 礓	mmm
-亖	mmm
 礰	mmm
-硜	mmm;
-碔	mmm;;
+磊	mmm;
+硜	mmm;;
+碔	mmm;;;
 醹	mmmb
 頸	mmmc
 頙	mmmc
@@ -17402,6 +17442,8 @@ encoder:
 鱐	nflx
 鯡	nfly
 魟	nfm
+鮖	nfm
+鮖	nfm;
 鮞	nfmb
 鱱	nfmb
 魳	nfmb
@@ -18878,11 +18920,11 @@ encoder:
 飩	oipu
 飩	oipu;
 侔	oiq
-含	oir
 倉	oir
+含	oir
 佁	oir
 傏	oir
-倉	oir;
+含	oir;
 佁	oir;;
 饌	oirc
 餌	oisj
@@ -19156,6 +19198,7 @@ encoder:
 仝	om
 仜	om
 亼	om
+佦	om
 丘	om;
 仝	om;;
 仜	om;;;
@@ -19206,11 +19249,13 @@ encoder:
 乒	omh
 伢	omh
 伢	omh;
+令	omi
 乓	omi
 傉	omi
 伝	omi
-傉	omi;
-伝	omi;;
+乓	omi;
+傉	omi;;
+伝	omi;;;
 伻	omj
 仠	omj
 仠	omj;
@@ -19380,12 +19425,16 @@ encoder:
 像	ono
 氝	onob
 雂	onog
+念	onp
 愈	onp
 忥	onp
-忥	onp;
+愈	onp;
+忥	onp;;
 健	onq
 氰	onqb
+含	onr
 儋	onr
+儋	onr;
 佲	onr
 佲	onr;
 仍	ons
@@ -19402,6 +19451,7 @@ encoder:
 氲	onwt
 氲	onwt;
 氦	onyo
+衾	onyv
 儋	onz
 無	oo
 仌	oo
@@ -21227,7 +21277,9 @@ encoder:
 摲	qjl
 控	qjm
 揎	qjm
+砉	qjm
 揎	qjm;
+砉	qjm;;
 砉	qjmr
 挖	qjn
 擰	qjn
@@ -21354,6 +21406,7 @@ encoder:
 扸	qll
 扸	qll;
 蜇	qlli
+硩	qlm
 硩	qlmr
 拂	qln
 乴	qln
@@ -21375,7 +21428,9 @@ encoder:
 誓	qlz
 表	qm
 扛	qm
+拓	qm
 扛	qm;
+拓	qm;;
 搢	qma
 撍	qma
 撍	qma;
@@ -22589,12 +22644,14 @@ encoder:
 跳	rmlo
 跩	rmlp
 啞	rmm
+跖	rmm
 呸	rmm
 嚦	rmm
 咺	rmm
 唖	rmm
-呸	rmm;
-嚦	rmm;;
+跖	rmm;
+呸	rmm;;
+嚦	rmm;;;
 躎	rmmb
 趶	rmmd
 跮	rmmg
@@ -23032,6 +23089,9 @@ encoder:
 跨	rrks
 跳	rrlo
 跩	rrlp
+跖	rrm
+碞	rrm
+碞	rrm;
 嚴	rrmk
 厳	rrmk
 厳	rrmk;
@@ -23526,6 +23586,7 @@ encoder:
 聚	seho
 屬	sei
 蜸	seli
+硻	sem
 瑿	semg
 毉	semo
 医	semo
@@ -24007,6 +24068,7 @@ encoder:
 聎	sjlo
 聘	sjls
 耽	sjlu
+礕	sjm
 聏	sjmb
 顳	sjmc
 璧	sjmg
@@ -24637,6 +24699,8 @@ encoder:
 剘	tcln
 黆	tclu
 蓊	tcm
+碁	tcm
+碁	tcm;
 甉	tcmn
 碁	tcmr
 彂	tcnk
@@ -24886,6 +24950,7 @@ encoder:
 恙	tgp
 戁	tgp
 戁	tgp;
+叢	tgse
 蓋	tgt
 盖	tgt
 盖	tgt;
@@ -25310,6 +25375,7 @@ encoder:
 菅	tjrf
 鞓	tjrg
 葧	tjs
+叢	tjse
 靭	tjsi
 靱	tjsk
 鞀	tjsr
@@ -25526,12 +25592,11 @@ encoder:
 荁	tmm
 藶	tmm
 姜	tmm
-茎	tmm
-苈	tmm
 莖	tmm;
 薤	tmm;;
 薤	tmmf
 蕤	tmmj
+藞	tmmm
 荊	tmn
 茢	tmn
 艼	tmn
@@ -26791,10 +26856,12 @@ encoder:
 峀	ulw;
 徘	uly
 徑	um
+岩	um
 屵	um
 屸	um
-屵	um;
-屸	um;;
+岩	um;
+屵	um;;
+屸	um;;;
 嶜	uma
 旹	uma
 旹	uma;
@@ -27098,8 +27165,8 @@ encoder:
 粜	uufd
 兕	uuhu
 崻	uui
-徵	uuk
 微	uuk
+徵	uuk
 黴	uuk
 徽	uuk
 徾	uuk
@@ -27109,7 +27176,7 @@ encoder:
 徴	uuk
 征	uuk
 霉	uuk
-微	uuk;
+徵	uuk;
 黴	uuk;;
 霉	uukj
 黴	uukk
@@ -27317,6 +27384,7 @@ encoder:
 剝	veln
 剥	veln
 剥	veln;
+砮	vem
 砮	vemr
 弩	ven
 孥	vend
@@ -28146,6 +28214,7 @@ encoder:
 經	vm
 妅	vm
 経	vm
+妬	vm
 妅	vm;
 経	vm;;;
 嬬	vmb
@@ -28198,13 +28267,12 @@ encoder:
 孋	vmp
 牃	vmpd
 彘	vmpp
-妒	vmr
 妬	vmr
 妸	vmr
 娝	vmr
 娪	vmr
-妬	vmr;
-妸	vmr;;
+妸	vmr;
+娝	vmr;;
 嫮	vms
 妍	vmt
 牂	vmtq
@@ -30013,6 +30081,7 @@ encoder:
 棄	yitd
 充	yiu
 袬	yiv
+畜	yiw
 夣	yiwn
 玆	yiyi
 兹	yiyi
@@ -30236,16 +30305,20 @@ encoder:
 通	ynb
 遹	ynb
 遹	ynb;
+贏	ynbc
 椉	ynd
 烹	ynf
 遜	ynf
 遜	ynf;
 鵉	ynhf
+鸁	ynhf
+鸁	ynhf;
 逸	yni
 歺	yni
 歺	yni;
 迅	ynj
 劥	ynks
+蠃	ynli
 頏	ynmc
 劇	ynn
 迻	ynn
@@ -30253,10 +30326,15 @@ encoder:
 邟	ynnl
 邂	ynq
 辸	yns
+驘	ynsf
 邆	ynt
+羸	yntq
 袤	ynv
+嬴	ynv
 袲	ynv
-袲	ynv;
+嬴	ynv;
+袲	ynv;;
+臝	ynwd
 迯	yny
 進	yo
 込	yo
@@ -30329,6 +30407,7 @@ encoder:
 旙	yphw
 勴	ypks
 蠪	ypli
+砦	ypm
 鬳	ypmb
 龒	ypmf
 祡	ypmf
@@ -32062,4 +32141,5 @@ encoder:
 Δ	xdelta
 °	xdegree
 ±	xpm
-
+×	xtimes
+÷	xdiv
