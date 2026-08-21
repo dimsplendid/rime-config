@@ -372,9 +372,9 @@ encoder:
 穆	;hh
 鵹	;hhf
 犂	;hhq
-餽	;hi
 餓	;hi
-餓	;hi;
+餽	;hi
+餽	;hi;
 稗	;hj
 秊	;hj
 秊	;hj;
@@ -29448,10 +29448,10 @@ encoder:
 ∭	xhc
 ∮	xhc;
 ∬	xhc;;
+→	xhm
+←	xhm
 ↑	xhm
 ↓	xhm
-←	xhm
-→	xhm
 ↖	xhm
 ↗	xhm
 ↙	xhm
@@ -29469,8 +29469,9 @@ encoder:
 ⇅	xhm
 ↔	xhm
 ↕	xhm
-↓	xhm;
-←	xhm;;
+←	xhm;
+↑	xhm;;
+↓	xhm;;;
 ＼	xhov
 ×	xhr
 ╳	xhr
@@ -32143,3 +32144,16 @@ encoder:
 ±	xpm
 ×	xtimes
 ÷	xdiv
+μ	xmu
+# block plot
+┌	xbu
+┐	xbo
+└	xbm
+┘	xbl
+├	xbmu
+┬	xbou
+┤	xblo
+┴	xblm
+│	xbj
+─	xbi
+┼	xbji
