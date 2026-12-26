@@ -17,3 +17,7 @@ patch:
   # Disable auto-commit on 5 characters (Force spacebar to commit)
   speller/commit_on_completion: false
   # "speller/commit_on_completion": true
+
+  # Disable shift + `-` become ——
+  "punctuator/half_shape/_": "_"
+  "punctuator/full_shape/_": "_"

@@ -6212,12 +6212,12 @@ encoder:
 溧	emd;
 潥	emd;;
 瀀	eme
-源	emf
 漂	emf
+源	emf
 鴻	emf
 沶	emf
 漹	emf
-漂	emf;
+源	emf;
 鴻	emf;;
 鴻	emff
 汪	emg
@@ -13485,7 +13485,9 @@ encoder:
 敧	krye
 袈	kryv
 力	ks
+脅	ksb
 瘺	ksb
+瘺	ksb;
 癜	kse
 瘳	ksh
 綔	kshf
